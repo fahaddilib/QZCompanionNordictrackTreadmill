@@ -1,0 +1,112 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        ec0b8ac org.cagnulein.qzcompanionnordictracktreadmill/.MainActivity filter 3c53b5d
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      android.intent.action.BOOT_COMPLETED:
+        15b3975 org.cagnulein.qzcompanionnordictracktreadmill/.BootUpReceiver filter 2fb7134
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Category: "android.intent.category.DEFAULT"
+
+Service Resolver Table:
+  Non-Data Actions:
+      android.accessibilityservice.AccessibilityService:
+        4d74d0a org.cagnulein.qzcompanionnordictracktreadmill/.MyAccessibilityService filter 12a0c07 permission android.permission.BIND_ACCESSIBILITY_SERVICE
+          Action: "android.accessibilityservice.AccessibilityService"
+
+Permissions:
+  Permission [org.cagnulein.qzcompanionnordictracktreadmill.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (8e1097b):
+    sourcePackage=org.cagnulein.qzcompanionnordictracktreadmill
+    uid=10076 gids=null type=0 prot=signature
+    perm=Permission{8d6b398 org.cagnulein.qzcompanionnordictracktreadmill.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    packageSetting=PackageSetting{db2f7f1 org.cagnulein.qzcompanionnordictracktreadmill/10076}
+
+Registered ContentProviders:
+  org.cagnulein.qzcompanionnordictracktreadmill/com.google.mlkit.common.internal.MlKitInitProvider:
+    Provider{2252fd6 org.cagnulein.qzcompanionnordictracktreadmill/com.google.mlkit.common.internal.MlKitInitProvider}
+
+ContentProvider Authorities:
+  [org.cagnulein.qzcompanionnordictracktreadmill.mlkitinitprovider]:
+    Provider{2252fd6 org.cagnulein.qzcompanionnordictracktreadmill/com.google.mlkit.common.internal.MlKitInitProvider}
+      applicationInfo=ApplicationInfo{3ecc257 org.cagnulein.qzcompanionnordictracktreadmill}
+
+Key Set Manager:
+  [org.cagnulein.qzcompanionnordictracktreadmill]
+      Signing KeySets: 21
+
+Packages:
+  Package [org.cagnulein.qzcompanionnordictracktreadmill] (db2f7f1):
+    userId=10076
+    pkg=Package{54f7144 org.cagnulein.qzcompanionnordictracktreadmill}
+    codePath=/data/app/org.cagnulein.qzcompanionnordictracktreadmill-liW16H9wJSZGdXFloFilWg==
+    resourcePath=/data/app/org.cagnulein.qzcompanionnordictracktreadmill-liW16H9wJSZGdXFloFilWg==
+    legacyNativeLibraryDir=/data/app/org.cagnulein.qzcompanionnordictracktreadmill-liW16H9wJSZGdXFloFilWg==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    versionCode=175 minSdk=21 targetSdk=34
+    versionName=3.6.23
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{3ecc257 org.cagnulein.qzcompanionnordictracktreadmill}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION PARTIALLY_DIRECT_BOOT_AWARE ]
+    dataDir=/data/user/0/org.cagnulein.qzcompanionnordictracktreadmill
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2025-11-29 10:06:08
+    firstInstallTime=2025-11-29 10:06:09
+    lastUpdateTime=2025-11-29 10:06:09
+    signatures=PackageSignatures{5ee222d version:3, signatures:[4fae3531], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    declared permissions:
+      org.cagnulein.qzcompanionnordictracktreadmill.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature, INSTALLED
+    requested permissions:
+      android.permission.FOREGROUND_SERVICE
+      android.permission.INTERNET
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.MANAGE_EXTERNAL_STORAGE
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.WAKE_LOCK
+      android.permission.READ_LOGS
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.GET_TASKS
+      android.permission.PACKAGE_USAGE_STATS
+      org.cagnulein.qzcompanionnordictracktreadmill.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    install permissions:
+      org.cagnulein.qzcompanionnordictracktreadmill.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.READ_EXTERNAL_STORAGE: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.WRITE_EXTERNAL_STORAGE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=225666 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      gids=[3003]
+      runtime permissions:
+
+Package Changes:
+  Sequence number=5
+  User 0:
+    seq=3, package=org.cagnulein.qzcompanionnordictracktreadmill
+    seq=4, package=com.ifit.standalone
+
+
+Dexopt state:
+  [org.cagnulein.qzcompanionnordictracktreadmill]
+    path: /data/app/org.cagnulein.qzcompanionnordictracktreadmill-liW16H9wJSZGdXFloFilWg==/base.apk
+      arm64: [status=speed-profile] [reason=install]
+
+
+Compiler stats:
+  [org.cagnulein.qzcompanionnordictracktreadmill]
+     base.apk - 5305

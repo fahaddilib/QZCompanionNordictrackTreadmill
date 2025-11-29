@@ -1,0 +1,56 @@
+Log generated at Sat 29 Nov 2025 10:05:38 AM GMT for IP 192.168.1.247
+
+Pinging 192.168.1.247 ...
+PING 192.168.1.247 (192.168.1.247) 56(84) bytes of data.
+64 bytes from 192.168.1.247: icmp_seq=1 ttl=64 time=87.6 ms
+
+--- 192.168.1.247 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 87.619/87.619/87.619/0.000 ms
+
+Connecting to treadmill via ADB ...
+
+disconnected everything
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+connected to 192.168.1.247:5555
+
+List of devices attached
+192.168.1.247:5555     unauthorized transport_id:1
+
+Android version:
+9
+SDK version:
+28
+
+Checking for previous installation ...
+QZ Companion not installed
+
+Installing QZ Companion ...
+Success
+Launching QZ Companion ...
+
+  bash arg: -p
+  bash arg: org.cagnulein.qzcompanionnordictracktreadmill
+  bash arg: 1
+args: [-p, org.cagnulein.qzcompanionnordictracktreadmill, 1]
+ arg: "-p"
+ arg: "org.cagnulein.qzcompanionnordictracktreadmill"
+ arg: "1"
+data="org.cagnulein.qzcompanionnordictracktreadmill"
+Events injected: 1
+## Network stats: elapsed time=194ms (0ms mobile, 0ms wifi, 194ms not connected)
+Launching iFit ...
+
+  bash arg: -p
+  bash arg: com.ifit.standalone
+  bash arg: 1
+args: [-p, com.ifit.standalone, 1]
+ arg: "-p"
+ arg: "com.ifit.standalone"
+ arg: "1"
+data="com.ifit.standalone"
+Events injected: 1
+## Network stats: elapsed time=80ms (0ms mobile, 0ms wifi, 80ms not connected)
+
+Rebooting treadmill ...
