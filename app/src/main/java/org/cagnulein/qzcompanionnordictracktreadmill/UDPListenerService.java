@@ -111,6 +111,7 @@ public class UDPListenerService extends Service {
             case nordictrack_2450:
                 y1Speed = 807;      //vertical position of slider at 2.0
                 y1Inclination = 717;    //vertical position of slider at 0.0
+                break;
             case x14i:
                 y1Speed = 785;      //vertical position of slider at 2.0
                 y1Inclination = 645;    //vertical position of slider at 0.0
